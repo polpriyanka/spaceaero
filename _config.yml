@@ -1,5 +1,5 @@
 title: SpaceAero
-description: Ron's rocketry project. Build logs, flight data, and articles.
+description: Ronit Pol's rocketry project. Build logs, flight data, and articles.
 url: "https://spaceaero.org"
 permalink: /articles/:title/
 markdown: kramdown
