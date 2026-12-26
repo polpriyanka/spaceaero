@@ -101,3 +101,16 @@
   article.post .body table{border-collapse:collapse;width:100%;margin:0 0 18px;font-size:15px}
   article.post .body th,article.post .body td{border:1px solid var(--line);padding:8px 10px;text-align:left}
   .back{display:inline-block;margin-top:24px}
+
+  /* ===== LinkedIn integration ===== */
+  .connect-link{display:inline-flex;align-items:center;gap:9px;font-size:16px;color:var(--ink);text-decoration:none;border-bottom:1px solid #555;padding-bottom:2px}
+  .connect-link:hover{border-bottom-color:var(--ink)}
+  .connect-link svg{width:17px;height:17px;flex:none}
+  .share-row{display:flex;align-items:center;gap:16px;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
+  .share-row a,.share-row button{display:inline-flex;align-items:center;gap:7px;font:inherit;color:var(--ink);background:none;border:none;padding:0;cursor:pointer;text-decoration:none;border-bottom:1px solid #555}
+  .share-row a:hover,.share-row button:hover{border-bottom-color:var(--ink)}
+  .share-row svg{width:15px;height:15px;flex:none}
+  .share-sep{color:var(--line)}
+  .share-copied{color:var(--muted)}
+  footer a.li{color:var(--muted)}
+  footer a.li:hover{color:var(--ink)}

@@ -9,6 +9,19 @@ layout: null
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ h.title }}</title>
 <meta name="description" content="{{ h.tagline }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SpaceAero">
+<meta property="og:title" content="{{ h.title }}">
+<meta property="og:description" content="{{ h.tagline | xml_escape }}">
+<meta property="og:url" content="{{ '/' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/og-default.png' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ h.title }}">
+<meta name="twitter:description" content="{{ h.tagline | xml_escape }}">
+<meta name="twitter:image" content="{{ '/assets/og-default.png' | absolute_url }}">
+<link rel="canonical" href="{{ '/' | absolute_url }}">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
@@ -62,6 +75,12 @@ layout: null
       <p class="muted" style="margin-top:12px">{{ h.about_text }}</p>
     </section>
 
+    <section id="connect">
+      <h2>Connect</h2>
+      <p class="lead">I'm interested in connecting with students, engineers and researchers who share my interests in aerospace engineering, rocketry, space exploration and engineering economics.</p>
+      <p style="margin-top:14px"><a class="connect-link" href="https://www.linkedin.com/in/ronit-pol/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.8-1.95 3.7-1.95 3.96 0 4.7 2.45 4.7 5.64V21h-4v-5.3c0-1.26-.02-2.9-1.76-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg> Connect with me on LinkedIn &#8599;</a></p>
+    </section>
+
     <section id="plan">
       <h2>{{ h.plan_heading }}</h2>
       <div class="grid">
@@ -78,7 +97,7 @@ layout: null
 
   <footer>
     <div class="wrap">
-      <p>{{ h.footer }}</p>
+      <p>{{ h.footer }} &middot; <a class="li" href="https://www.linkedin.com/in/ronit-pol/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a></p>
       <p style="margin-top:8px">Flying under the <a href="https://www.nar.org/safety-information/model-rocket-safety-code/" target="_blank" rel="noopener">NAR Model Rocket Safety Code</a>.</p>
     </div>
   </footer>
