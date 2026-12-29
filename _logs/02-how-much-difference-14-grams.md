@@ -1,6 +1,6 @@
 ---
 layout: article
-title: "Log 02: How Much Difference Can 14 Grams Make?"
+title: "Log 02: Investigating the Effect of Payload Mass on Rocket Altitude"
 date: 2026-12-29
 number: 2
 published: true
