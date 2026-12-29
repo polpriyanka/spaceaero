@@ -1,7 +1,7 @@
 ---
 layout: article
 title: "Log 01: My first instrumented rocket flight"
-date: 2026-11-14
+date: 2026-11-21
 number: 1
 tags: [alpha iii, openrocket, flight data]
 summary: "My first instrumented flight with an Estes Alpha III and A8-3 motor. Comparing simulation predictions with flight observations and investigating how additional payload mass affects performance."
