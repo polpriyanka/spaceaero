@@ -5,7 +5,7 @@ date: 2026-12-29
 number: 2
 published: true
 tags: [alpha iii, a8-3, python, mass, flight data]
-summary: "A computational investigation of one question from Log 01: how much altitude a rocket loses by carrying an extra 14 grams. A simplified Python model, with results clearly labeled as estimates and kept separate from the flight records still under review."
+summary: "How much can 14 grams change a rocket's flight? My simplified Python model predicts a 42% reduction in peak altitude, with nearly 90% of the difference occurring after the motor stops producing thrust."
 ---
 
 While reviewing the results from my first instrumented rocket flight, I noticed something I hadn't given much thought to when building the rocket.
@@ -53,7 +53,7 @@ Physical testing is still necessary, but simulations can help me decide which ex
 
 ## Reviewing my first flight
 
-In Log 01, I documented the construction and first instrumented flight of my Alpha III.
+The question came from [my first instrumented flight](/logs/01-first-instrumented-flight/). My notes listed the modified rocket at 48 grams without the motor, 14 grams above the standard kit weight.
 
 My original flight notes included the following information.
 

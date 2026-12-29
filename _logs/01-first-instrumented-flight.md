@@ -48,7 +48,7 @@ I chose the Estes Alpha III because it is simple and has enough space for a smal
 
 ## Simulation (OpenRocket)
 
-Before flying, I ran a simulation in OpenRocket using the following inputs.
+Before flying, I ran a simulation in OpenRocket. These are the inputs recorded in my original notes. I still need to confirm whether the saved OpenRocket model included the additional mass of the payload bay and sensor.
 
 | Parameter | Value |
 |---|---|
@@ -127,7 +127,7 @@ Percentage increase:
 
 <div class="eqn"><span class="frac"><span class="num">63.6 − 49.6</span><span class="den">49.6</span></span> × 100 = 28.2%</div>
 
-An additional 14 grams may seem small, but it represents a 28.2% increase in the estimated launch mass. This is something I want to investigate further in my next build log.
+An additional 14 grams may seem small, but it represents a 28.2% increase in the estimated launch mass. I wanted to see how much those extra 14 grams could affect the flight. In [Log 02](/logs/02-how-much-difference-14-grams/), I compared two rocket masses using the same motor.
 
 That made me question whether the original simulation accurately accounted for the additional weight of the payload bay and sensor. A preliminary check using published A8 motor thrust data produced a lower altitude estimate for the heavier configuration, but I need to verify the original simulation and altimeter records before drawing a conclusion.
 
