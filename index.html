@@ -41,7 +41,7 @@ layout: null
 
     <section id="logs">
       <h2>Build logs</h2>
-      {% assign logs = site.logs | sort: "number" %}
+      {% assign logs = site.logs | sort: "number" | reverse %}
       {% for log in logs %}
       <div class="log">
         <div class="date">{{ log.date | date: "%B %-d, %Y" }}</div>
