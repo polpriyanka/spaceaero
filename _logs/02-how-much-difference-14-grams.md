@@ -3,7 +3,7 @@ layout: article
 title: "Log 02: How Much Difference Can 14 Grams Make?"
 date: 2026-12-29
 number: 2
-published: false
+published: true
 tags: [alpha iii, a8-3, python, mass, flight data]
 summary: "A computational investigation of one question from Log 01: how much altitude a rocket loses by carrying an extra 14 grams. A simplified Python model, with results clearly labeled as estimates and kept separate from the flight records still under review."
 ---
