@@ -41,13 +41,11 @@ My original setup cost $140, which included the rocket kit, motors, recovery equ
 
 This investigation didn't require another motor, additional equipment or a trip to the launch field.
 
-| Item | Additional cost |
+| Project expenditure | Cost |
 |---|---|
-| Existing computer | $0 |
-| Python | $0 |
-| Published motor data | $0 |
-| Existing rocket measurements | $0 |
-| Total additional equipment cost | $0 |
+| Original rocket and testing equipment | $140 |
+| Additional equipment for this investigation | $0 |
+| Total recorded project expenditure | $140 |
 
 One advantage of computational modeling is that I can investigate different configurations before spending money on additional equipment or flight tests.
 
@@ -179,9 +177,9 @@ These assumptions allow me to isolate the effect of mass. They also limit how ac
 
 These results are calculated estimates from a simplified Python model. They are independent of the original OpenRocket predictions and flight measurements.
 
-![Figure 1. Powered ascent and coasting height for both rocket configurations, as modeled.]({{ "/assets/log02/altitude-phases.png" | relative_url }})
+![Stacked bar chart comparing powered ascent and coasting height for the standard and modified Alpha III configurations, both excluding aerodynamic drag.]({{ "/assets/log02/altitude-phases.png" | relative_url }})
 
-*Figure 1. Modeled powered ascent and coasting height for both configurations. Simplified estimates, drag excluded.*
+*Figure 1. Comparison of powered ascent and coasting height for the standard and modified Alpha III configurations. Both simulations exclude aerodynamic drag.*
 
 ## Analysis
 
@@ -247,7 +245,7 @@ The percentage of the altitude difference that developed during coasting was:
 
 <div class="eqn"><span class="frac"><span class="num">125.47</span><span class="den">139.73</span></span> &times; 100 = 89.8%</div>
 
-Approximately 90% of the difference in maximum altitude developed after the motor stopped producing thrust.
+What surprised me was how small the altitude difference was when the motor stopped burning. At that point, the two rockets were only about 14 feet apart in height. By the time they reached their maximum altitudes, that difference had grown to almost 140 feet. Nearly 90% of the altitude difference in my model developed during the coasting phase.
 
 The additional mass affected the rocket while the motor was burning, but the consequences of entering the coasting phase at a lower velocity continued throughout the rest of the ascent.
 
@@ -260,6 +258,7 @@ There are several limitations to this investigation.
 - The motor thrust curve represents published test data rather than the specific motor used during my first flight.
 - The additional payload could also change the rocket's aerodynamic characteristics and center of gravity.
 - The original rocket mass and flight records still require verification.
+- The 14-gram difference is based on the manufacturer's listed rocket mass and my original build notes. I haven't yet measured how much of that difference comes from the sensor, payload bay, mounting materials or variations in construction.
 
 The calculated altitudes should therefore be interpreted as estimates under simplified conditions.
 
@@ -295,9 +294,9 @@ When I started building my rocket, 14 grams seemed like a relatively small amoun
 
 Working through these calculations helped me understand why aerospace engineers pay so much attention to the mass of individual components.
 
-Every additional component serves a purpose. It also comes with a cost in weight, performance and sometimes money.
+For my next build, I want to compare three things when selecting a sensor: its weight, its cost and the quality of the data it provides. A lighter sensor might improve flight performance, but would it provide the measurements I need? And how much would it cost to save a few grams?
 
-Understanding those decisions is one of the reasons I'm interested in studying aerospace engineering and engineering economics.
+These are the kinds of decisions that make me interested in both aerospace engineering and engineering economics.
 
 ## Simulation files
 
