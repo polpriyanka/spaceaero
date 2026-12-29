@@ -1,0 +1,3 @@
+scenario,no_motor_g,initial_g,impulse_Ns,burnout_m_s,powered_m,coast_m,peak_m,peak_ft
+stock_reference,34,50.35,2.320194,40.693512,17.2548,84.401727,101.656527,333.518789
+log01_mass_assumption,48,64.35,2.320194,30.093976,12.907311,46.159397,59.066708,193.788412
