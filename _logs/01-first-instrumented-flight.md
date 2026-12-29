@@ -64,7 +64,14 @@ My original simulation notes listed the following predictions.
 - Peak acceleration: approximately 11 to 12 g
 - Time to apogee: approximately 4.1 seconds
 
-A separate hand calculation using the A8-3's published maximum thrust suggested a higher peak acceleration. Using the manufacturer's maximum thrust of 10.70 N and the estimated launch mass of 63.6 g, and ignoring air resistance, I calculated a peak upward acceleration of approximately 16 g under simplified conditions. The actual acceleration depends on how thrust and rocket mass change during the flight.
+A separate hand calculation using the A8-3's published maximum thrust suggested a higher peak acceleration. Using the manufacturer's published maximum thrust and estimated launch mass, I calculated the approximate peak upward acceleration using Newton's second law.
+
+<div class="eqn">a = <span class="frac"><span class="num">F</span><span class="den">m</span></span> − g</div>
+<div class="eqn">a = <span class="frac"><span class="num">10.70</span><span class="den">0.0636</span></span> − 9.81</div>
+<div class="eqn">a = 158.43 m/s<sup>2</sup></div>
+<div class="eqn">a ≈ 16 g</div>
+
+This simplified calculation assumes the initial launch mass and ignores air resistance. The actual acceleration depends on how thrust and rocket mass change during the flight.
 
 ## Flight day
 
@@ -90,7 +97,13 @@ The following figures come from my original flight notes and are pending verific
 
 ### Apogee
 
-Based on my original records, the rocket reached an altitude 25 feet below the simulation prediction. I calculated the percentage difference as (287 - 312) / 312 x 100 = -8.01%, based on those original records.
+Based on my original records, the rocket reached an altitude 25 feet below the simulation prediction.
+
+<div class="eqn">Percentage difference = <span class="frac"><span class="num">Recorded − Predicted</span><span class="den">Predicted</span></span> × 100</div>
+<div class="eqn">= <span class="frac"><span class="num">287 − 312</span><span class="den">312</span></span> × 100</div>
+<div class="eqn">= −8.01%</div>
+
+Based on my original flight notes, the recorded altitude was approximately 8% below the predicted altitude. Both figures remain under review.
 
 My initial explanation was that light wind, weathercocking, launch rod friction and normal motor variation may have contributed to the difference.
 
@@ -102,7 +115,21 @@ However, when reviewing the calculations, I found another variable worth investi
 | Motor mass | 15.6 g | 15.6 g |
 | Estimated launch mass | 49.6 g | 63.6 g |
 
-The additional 14 grams represent approximately a 28.2% increase in launch mass compared with the standard configuration. That made me question whether the original simulation accurately accounted for the additional weight of the payload bay and sensor. A preliminary check using published A8 motor thrust data produced a lower altitude estimate for the heavier configuration, but I need to verify the original simulation and altimeter records before drawing a conclusion. A follow-up log will investigate the added mass in more detail.
+Standard launch mass:
+
+<div class="eqn">34 + 15.6 = 49.6 g</div>
+
+Modified launch mass:
+
+<div class="eqn">48 + 15.6 = 63.6 g</div>
+
+Percentage increase:
+
+<div class="eqn"><span class="frac"><span class="num">63.6 − 49.6</span><span class="den">49.6</span></span> × 100 = 28.2%</div>
+
+An additional 14 grams may seem small, but it represents a 28.2% increase in the estimated launch mass. This is something I want to investigate further in my next build log.
+
+That made me question whether the original simulation accurately accounted for the additional weight of the payload bay and sensor. A preliminary check using published A8 motor thrust data produced a lower altitude estimate for the heavier configuration, but I need to verify the original simulation and altimeter records before drawing a conclusion.
 
 ### Peak acceleration
 
@@ -140,6 +167,16 @@ Most student rocket projects only show the successful launches. The useful infor
 
 - Year 1: Reliable data logging and building experience, with NAR certification as a longer-term goal.
 - Year 2: A larger scratch-built rocket with a recoverable payload.
-- Competitions: The American Rocketry Challenge and NASA TechRise with the local CENJARS club.
+- Competitions: Explore opportunities to participate in the American Rocketry Challenge and NASA TechRise.
+- Local rocketry: Attend launches and learn from experienced members of the Central New Jersey Area Rocketry Society (CENJARS), NAR Section #698.
 
 Starship Flight 15 showed what careful measurement can achieve at the highest level. SpaceAero is my attempt to apply the same approach at the high-school level: fly, measure, learn, and share the results.
+
+## Sources
+
+1. [Estes Industries: Alpha III Model Rocket Specifications](https://estesrockets.com/products/alpha-iii)
+2. [Estes Industries: A8-3 Engine Specifications](https://estesrockets.com/products/a8-3-engines)
+3. [National Association of Rocketry: Estes A8 Motor Certification and Static Test Data](https://www.thrustcurve.org/motors/cert/62e1472fd917b20004b6c82c/A8.pdf)
+4. [OpenRocket: Rocket Flight Simulation Software](https://openrocket.info/)
+5. [SpaceX: Starship Flight 15](https://www.spacex.com/launches/starship-flight-15)
+6. [CENJARS: Central New Jersey Area Rocketry Society](https://cenjars.org/)
