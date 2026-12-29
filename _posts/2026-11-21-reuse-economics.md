@@ -1,7 +1,7 @@
 ---
 layout: article
-title: "Landing Saves the Rocket — but Does It Save Money?"
-summary: "A simple, reproducible cost model of when reusing a rocket's first stage becomes cheaper per kilogram than discarding it — and when more flights can't help."
+title: "Landing Saves the Rocket, but Does It Save Money?"
+summary: "A simple, reproducible cost model of when reusing a rocket's first stage becomes cheaper per kilogram than discarding it, and when more flights can't help."
 ---
 
 *How payload capacity and refurbishment affect the economics of rocket reuse.*
@@ -94,7 +94,7 @@ Here, B_R is reusable booster manufacturing cost, R is recovery cost per flight,
 
 ### Sensitivity analysis
 
-To test how the answer depends on uncertain inputs, the model combines four payload reductions — 10%, 20%, 30%, and 40% — with four refurbishment costs: $1 million, $3 million, $6 million, and $10 million. Each combination is evaluated for one through twenty flights, producing 320 evaluations. All other assumptions remain fixed. These ranges are exploratory; they are not presented as confidence intervals or verified operating ranges for an actual rocket.
+To test how the answer depends on uncertain inputs, the model combines four payload reductions (10%, 20%, 30%, and 40%) with four refurbishment costs: $1 million, $3 million, $6 million, and $10 million. Each combination is evaluated for one through twenty flights, producing 320 evaluations. All other assumptions remain fixed. These ranges are exploratory; they are not presented as confidence intervals or verified operating ranges for an actual rocket.
 
 ## Results
 
@@ -160,7 +160,7 @@ For the tested case with a 40% payload reduction and $10 million refurbishment c
 
 k_R(N) = ( 31 + 26/N ) × 1,000,000 / 12,000
 
-Even as N grows, the cost approaches approximately $2,583/kg — above the expendable benchmark of $2,500/kg. Therefore, this particular fixed-cost scenario would not become cheaper simply by adding more flights. Payload capacity or recurring expenses would also need to improve.
+Even as N grows, the cost approaches approximately $2,583/kg, above the expendable benchmark of $2,500/kg. Therefore, this particular fixed-cost scenario would not become cheaper simply by adding more flights. Payload capacity or recurring expenses would also need to improve.
 
 ## Limitations
 
@@ -178,7 +178,9 @@ Landing preserves valuable hardware. Whether it saves money depends on how much 
 
 ## Data and reproducibility
 
-A spreadsheet supplement accompanies this article. It contains the input assumptions, formulas, the baseline comparison, all 320 sensitivity evaluations, and instructions for reproducing the comparison table and figure. The supplied inputs reproduce the reported results; changing the inputs recalculates the workbook, while the article and its figure remain a record of the stated baseline.
+The model in this article is simple enough to reproduce by hand or in a spreadsheet. Every input assumption is stated above, the cost-per-flight and cost-per-kilogram formulas are given in full, and the baseline comparison and the 320 sensitivity combinations all follow from those same formulas. Changing any assumption recalculates the result, while the article and its figure remain a record of the stated baseline.
+
+[Download the editable Excel model](/assets/research/Reuse-Economics.xlsx). Change the assumptions to see when reuse costs less per kilogram. The Trials sheet shows all 320 combinations of payload reduction, refurbishment cost and flight count.
 
 ---
 

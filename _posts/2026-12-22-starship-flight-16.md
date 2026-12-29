@@ -38,7 +38,13 @@ In this example, the reusable rocket is more economical.
 
 However, if its payload capacity decreases to 12,000 kilograms while its average launch cost remains unchanged, transportation costs increase to approximately \$2,917 per kilogram. Suddenly, the cheaper rocket becomes the more expensive transportation option.
 
-These are illustrative calculations, independent of SpaceX's actual operating costs.
+This raises a useful question. How much payload would the reusable rocket need to carry to break even with the expendable one at \$2,500 per kilogram? Dividing the launch cost by that target gives the answer.
+
+<div class="eqn">$35,000,000 &divide; $2,500 = 14,000 kg</div>
+
+At a launch cost of \$35 million, the reusable rocket would need to deliver at least 14,000 kilograms to match the expendable rocket's cost per kilogram. That gives engineers a measurable target for how much payload capacity they can afford to lose to recovery hardware and reserved propellant.
+
+These are illustrative calculations, independent of SpaceX's actual operating costs. How many flights would it take for reuse to cost less per kilogram? In [my earlier cost model](/articles/reuse-economics/), I explored how the answer changes with payload capacity and refurbishment costs.
 
 ## Recovery is only the beginning
 
