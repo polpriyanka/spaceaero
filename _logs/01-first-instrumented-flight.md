@@ -4,28 +4,31 @@ title: "Log 01: My first instrumented rocket flight"
 date: 2026-11-14
 number: 1
 tags: [alpha iii, openrocket, flight data]
-summary: "An Estes Alpha III with an onboard sensor on an A8-3 motor. OpenRocket predicted 312 ft; the real flight reached 287 ft (-8%), with clean, usable sensor data."
+summary: "My first instrumented flight with an Estes Alpha III and A8-3 motor. Comparing simulation predictions with flight observations and investigating how additional payload mass affects performance."
 ---
 
-SpaceAero was already underway when Starship Flight 15 achieved the first tower catch of an orbital upper stage on November 14, 2026. Watching that flight reinforced why I started this project: real progress comes from measuring what actually happens and learning from the data.
+SpaceAero was already underway when Starship Flight 15 achieved the first tower catch of an orbital upper stage on November 14, 2026. Watching that flight reinforced why I started this project. Real progress comes from measuring what actually happens and learning from the data.
 
 SpaceAero is my high-school rocketry project. The goal is to design, build, fly, and log real flight data (altitude, acceleration, and recovery), then share the full process so other students can learn from it too.
 
+**Correction note (December 28, 2026):** The predicted and recorded altitude figures and the ascent time in this log come from my original flight records and are being reviewed against the original OpenRocket simulation and sensor files. A follow-up log will look more closely at how the added payload mass affects the altitude estimate.
+
 ## At a glance
 
-| | |
+| Parameter | Details |
 |---|---|
-| **Rocket** | Estes Alpha III with added payload bay |
-| **Motor** | Estes A8-3 |
-| **Mass (no motor)** | 48 g |
-| **Stability** | ~2.1 calibers |
-| **Predicted apogee** | 312 ft |
-| **Actual apogee** | 287 ft (–8%) |
-| **Cost of first setup** | $140 |
+| Rocket | Estes Alpha III with added payload bay |
+| Motor | Estes A8-3 |
+| Mass (no motor) | 48 g |
+| Estimated launch mass | 63.6 g |
+| Stability | Approximately 2.1 calibers |
+| Original predicted apogee | 312 ft (pending verification) |
+| Originally recorded apogee | 287 ft (pending verification) |
+| Cost of first setup | $140 |
 
 ## Starting costs
 
-Total spent for the first complete test setup: **$140**. This covered:
+Total spent for the first complete test setup was $140. This covered:
 
 - Estes Alpha III rocket kit
 - A8-3 motors and recovery wadding
@@ -34,31 +37,34 @@ Total spent for the first complete test setup: **$140**. This covered:
 
 ## Building the rocket
 
-I chose the Estes Alpha III because it is simple and has enough space for a small sensor. Here is exactly what I did:
+I chose the Estes Alpha III because it is simple and has enough space for a small sensor. Here is exactly what I did.
 
 1. Assembled the rocket following the kit instructions.
 2. Added a small payload bay and mounted the sensor with foam padding.
-3. Weighed the finished rocket without a motor: **48 grams**.
-4. Found the center of gravity: **14.2 cm from the nose tip**.
-5. Checked stability in OpenRocket: approximately **2.1 calibers**.
-6. Selected an A8-3 motor for a low, safe first flight.
+3. Weighed the finished rocket without a motor: 48 grams.
+4. Found the center of gravity: 14.2 cm from the nose tip.
+5. Checked stability in OpenRocket: approximately 2.1 calibers.
+6. Selected an A8-3 motor for a low-altitude first flight.
 
 ## Simulation (OpenRocket)
 
-Before flying, I ran a simulation in OpenRocket with these inputs:
+Before flying, I ran a simulation in OpenRocket using the following inputs.
 
-- Rocket mass: 48 grams
-- Center of gravity: 14.2 cm from nose tip
-- Motor: Estes A8-3
-- Launch conditions: sea-level atmosphere, zero wind
+| Parameter | Value |
+|---|---|
+| Rocket mass without motor | 48 g |
+| Center of gravity | 14.2 cm from nose tip |
+| Motor | Estes A8-3 |
+| Atmospheric conditions | Sea-level atmosphere |
+| Wind speed | Zero wind |
 
-OpenRocket predicted:
+My original simulation notes listed the following predictions.
 
-- **Apogee:** 312 feet
-- **Peak acceleration:** approximately 11–12 g
-- **Time to apogee:** about 4.1 seconds
+- Apogee: 312 feet
+- Peak acceleration: approximately 11 to 12 g
+- Time to apogee: approximately 4.1 seconds
 
-A separate hand calculation using the A8-3's published peak thrust suggested a higher peak acceleration of roughly 15 g.
+A separate hand calculation using the A8-3's published maximum thrust suggested a higher peak acceleration. Using the manufacturer's maximum thrust of 10.70 N and the estimated launch mass of 63.6 g, and ignoring air resistance, I calculated a peak upward acceleration of approximately 16 g under simplified conditions. The actual acceleration depends on how thrust and rocket mass change during the flight.
 
 ## Flight day
 
@@ -72,38 +78,68 @@ At the field I:
 
 ## Flight results
 
-| Measurement | OpenRocket prediction | Actual flight | Difference |
+The following figures come from my original flight notes and are pending verification against the original simulation and sensor files.
+
+| Measurement | Original OpenRocket prediction | Recorded flight | Difference |
 |---|---|---|---|
-| Apogee | 312 ft | 287 ft | –25 ft (–8%) |
-| Peak acceleration | ~11–12 g | 11.4 g | Matches |
-| Time to apogee | ~4.1 s | 4.1 s | Match |
+| Apogee | 312 ft | 287 ft | -25 ft (-8.01%) |
+| Peak acceleration | ~11 to 12 g | 11.4 g | Within predicted range |
+| Time to apogee | ~4.1 s | 4.1 s | Same reported time |
 
 ## Analysis
 
-**Apogee.** The actual apogee was 25 feet (about 8%) lower than the OpenRocket prediction. This is normal for a first flight and can be explained by light wind causing slight weathercocking, small amounts of rail friction, and normal motor variation.
+### Apogee
 
-**Peak acceleration.** The peak acceleration of 11.4 g matched the OpenRocket prediction closely. The hand calculation had suggested around 15 g. The lower measured value is most likely due to the foam mounting slightly cushioning the sensor and the sampling rate possibly missing the true instantaneous peak.
+Based on my original records, the rocket reached an altitude 25 feet below the simulation prediction. I calculated the percentage difference as (287 - 312) / 312 x 100 = -8.01%, based on those original records.
 
-**Overall.** The flight was clean. The parachute deployed near apogee, the rocket landed safely, and the sensor returned usable data.
+My initial explanation was that light wind, weathercocking, launch rod friction and normal motor variation may have contributed to the difference.
+
+However, when reviewing the calculations, I found another variable worth investigating, the mass of the rocket itself. The standard Estes Alpha III weighs approximately 34 grams. My modified rocket was listed at 48 grams without the motor.
+
+| Configuration | Standard Alpha III | Modified Alpha III |
+|---|---|---|
+| Rocket mass | 34 g | 48 g |
+| Motor mass | 15.6 g | 15.6 g |
+| Estimated launch mass | 49.6 g | 63.6 g |
+
+The additional 14 grams represent approximately a 28.2% increase in launch mass compared with the standard configuration. That made me question whether the original simulation accurately accounted for the additional weight of the payload bay and sensor. A preliminary check using published A8 motor thrust data produced a lower altitude estimate for the heavier configuration, but I need to verify the original simulation and altimeter records before drawing a conclusion. A follow-up log will investigate the added mass in more detail.
+
+### Peak acceleration
+
+The recorded peak acceleration of 11.4 g fell within the original OpenRocket prediction of approximately 11 to 12 g. My simplified hand calculation suggested approximately 16 g. Several factors could contribute to this difference:
+
+- The difference between instantaneous peak thrust and recorded acceleration.
+- The sensor's sampling frequency.
+- Vibration and sensor mounting.
+- Differences in how gravity is accounted for.
+- Changes in rocket mass during motor burn.
+
+I would need the original acceleration readings and sensor specifications to determine which factors contributed most.
+
+### Overall
+
+The parachute deployed near apogee, the rocket landed safely, and the sensor returned flight data. Reviewing the results also showed me how important it is to check the assumptions behind a simulation before interpreting the difference between predicted and recorded performance.
 
 ## Next steps
 
 For the next flight I will:
 
-- Use a B6-4 motor for higher altitude and a longer data window.
+- Verify the original OpenRocket simulation and flight measurements.
+- Investigate how the additional payload mass affects altitude.
+- Evaluate the B6-4 motor for a higher-altitude flight.
 - Try a firmer sensor mounting method.
-- Work on reducing rail friction.
+- Work on reducing launch rod friction.
 - Launch in the lightest wind possible.
 - Calculate approximate velocity from the acceleration data.
 
 ## Why this project matters
 
-Most student rocket projects only show the successful launches. The useful information is usually in the details and the differences between prediction and reality. SpaceAero exists to keep the full record: what I bought, what I built, what the numbers showed, and what I will change next.
+Most student rocket projects only show the successful launches. The useful information is usually in the details and the differences between prediction and reality. SpaceAero exists to keep the full record of what I bought, what I built, what the numbers showed, and what I will change next.
 
 **Long-term plan**
 
-- **Year 1:** Reliable data logging and building experience, with NAR certification as a longer-term goal
-- **Year 2:** A larger scratch-built rocket with a recoverable payload
-- **Competitions:** The American Rocketry Challenge and NASA TechRise with the local CENJARS club
+- Year 1: Reliable data logging and building experience, with NAR certification as a longer-term goal.
+- Year 2: A larger scratch-built rocket with a recoverable payload.
+- Competitions: The American Rocketry Challenge and NASA TechRise with the local CENJARS club.
 
 Starship Flight 15 showed what careful measurement can achieve at the highest level. SpaceAero is my attempt to apply the same approach at the high-school level: fly, measure, learn, and share the results.
